@@ -26,4 +26,4 @@
 Ready to supercharge your autonomous AI agents? Get the latest version and access the binaries through our releases page:
 
 👉 **[Download Latest Release](../../releases)**
-                                      
+                                       
